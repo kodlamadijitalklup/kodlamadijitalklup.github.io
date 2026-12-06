@@ -1,47 +1,119 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kodlama Dijital</title>
+    <title>Açık Kaynak ve Projeler — Doğu Karadeniz Yeşil Bilişim Zirvesi</title>
+    <meta name="description" content="Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu açık kaynak proje deposu ve çıktıları.">
+    <link rel="icon" type="image/png" href="img/kluplogo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/png" href="img/Logo.png">
 </head>
 <body>
-    <header>
-        <nav id="head-menu">
-            <button id="menu-toggle" aria-label="Menüyü Aç/Kapat">☰</button>
-            <ul id="nav-links">
-                <li><a href="index.html"><img src="img/Logo.png" alt="Logo"></a></li>
-                
-                <li><a href="Etkinlikler.html"> Etkinlikler </a></li>
-                <li><a href="Projelerimiz.html">Projelerimiz</a></li>
-                <li><a href="Ekip.html">Ekip</a></li>
-                <li><a href="#">Bize Katıl</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section class="activities-page">
-            <div class="team-header">
-            <h2>Projelerimiz</h2>
-            <p>Kodlama ve Dijital Çözümler Kulübü bünyesinde geliştirdiğimiz projelerimiz.</p>
+    <a class="skip-link" href="#ana-icerik">İçeriğe atla</a>
+
+    <header class="site-header" role="banner">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-logo-wrap">
+                    <img src="img/kluplogo.png" alt="Kodlama ve Dijital Çözümler Kulübü Logosu" width="44" height="44">
+                </span>
+                <span class="brand-text">
+                    <span class="brand-title">Yeşil Bilişim Zirvesi</span>
+                    <span class="brand-sub">DOĞU KARADENİZ • ÜNİDES</span>
+                </span>
+            </a>
+
+            <nav aria-label="Ana gezinme">
+                <ul id="nav-menu" class="nav-menu">
+                    <li><a class="nav-link" href="index.html#ana-sayfa">Ana Sayfa</a></li>
+                    <li><a class="nav-link" href="index.html#hakkinda">Zirve Hakkında</a></li>
+                    <li><a class="nav-link" href="index.html#program">Program</a></li>
+                    <li><a class="nav-link" href="index.html#hackathon">Hackathon</a></li>
+                    <li><a class="nav-link" href="index.html#yesil-bilisim">Yeşil Bilişim</a></li>
+                    <li><a class="nav-link is-active" href="Projelerimiz.html">Projeler</a></li>
+                    <li><a class="nav-link" href="Ekip.html">Ekip</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a class="header-github" data-event-href="githubRepoUrl" href="https://github.com/kodlamadijitalklup/Yesil-Bilisim" target="_blank" rel="noopener noreferrer" aria-label="GitHub Deposu">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+                    </svg>
+                    <span>Yesil-Bilisim</span>
+                </a>
+                <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menüyü aç">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7"/>
+                        <line x1="4" y1="12" x2="20" y2="12"/>
+                        <line x1="4" y1="17" x2="20" y2="17"/>
+                    </svg>
+                </button>
+            </div>
         </div>
+    </header>
+
+    <main id="ana-icerik">
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow eyebrow--dark">Açık Kaynak Çıktılar</span>
+                <h1 class="section-title">Yeşil Bilişim Açık Kaynak Deposu</h1>
+                <p class="section-lead" style="max-width: 65ch;">
+                    Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu kapsamında üretilecek kod örnekleri, takım çözümleri ve Yeşil Bilişim E-Rehberi resmî GitHub deposunda paylaşılacaktır.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section--dark">
+            <div class="container">
+                <div class="github-card">
+                    <div>
+                        <span class="eyebrow eyebrow--dark">Resmî Depo</span>
+                        <h2>Bilgi Paylaşıldıkça Sürdürülebilir.</h2>
+                        <p>
+                            Zirvede kullanılan kod örnekleri, geliştirilen çözümler, akademik sunumlar ve Yeşil Bilişim E-Rehberi açık kaynak yaklaşımıyla yayımlanacaktır.
+                        </p>
+                        <a class="btn btn--primary" data-event-href="githubRepoUrl" href="https://github.com/kodlamadijitalklup/Yesil-Bilisim" target="_blank" rel="noopener noreferrer">
+                            GitHub Deposuna Git →
+                        </a>
+                    </div>
+                    <div class="repo-box">
+                        <div class="repo-path">
+                            <span data-event-field="githubRepoLabel">kodlamadijitalklup/Yesil-Bilisim</span>
+                        </div>
+                        <ul class="repo-deliverables">
+                            <li><span>Hackathon kod örnekleri</span><span class="repo-status">Planlanan Çıktı</span></li>
+                            <li><span>Optimize edilmiş takım çözümleri</span><span class="repo-status">Planlanan Çıktı</span></li>
+                            <li><span>Akademik seminer sunumları</span><span class="repo-status">Planlanan Çıktı</span></li>
+                            <li><span>Yeşil Bilişim E-Rehberi</span><span class="repo-status">Planlanan Çıktı</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
-    <footer>
-        <nav id="foot-menu">
-            <ul >
-                <li><a href="index.html">Ana Sayfa</a></li>
-                <li><a href="Etkinlikler.html"> Etkinlikler </a></li>
-                <li><a href="Projelerimiz.html">Projelerimiz</a></li>
-                <li><a href="Ekip.html">Ekip</a></li>
-                <li><a href="#">Bize Katıl</a></li>
-            </ul>
-            <ul id="links">
-                <li><a target="_blank" href="https://www.instagram.com/gmu.kodlamadijital?avpt=MXZ5eDl3emJudTkxcw%3D%3D&utm_source=qr" ><svg xmlns="http://www.w3.org/2000/svg" stroke="#ffffff" fill="#ffffff" stroke-width="0" viewBox="0 0 24 24" ><path d="M11.999 7.377a4.623 4.623 0 1 0 0 9.248 4.623 4.623 0 0 0 0-9.248zm0 7.627a3.004 3.004 0 1 1 0-6.008 3.004 3.004 0 0 1 0 6.008z"/><circle cx="16.806" cy="7.207" r="1.078"/><path d="M20.533 6.111A4.605 4.605 0 0 0 17.9 3.479a6.606 6.606 0 0 0-2.186-.42c-.963-.042-1.268-.054-3.71-.054s-2.755 0-3.71.054a6.554 6.554 0 0 0-2.184.42 4.6 4.6 0 0 0-2.633 2.632 6.585 6.585 0 0 0-.419 2.186c-.043.962-.056 1.267-.056 3.71 0 2.442 0 2.753.056 3.71.015.748.156 1.486.419 2.187a4.61 4.61 0 0 0 2.634 2.632 6.584 6.584 0 0 0 2.185.45c.963.042 1.268.055 3.71.055s2.755 0 3.71-.055a6.615 6.615 0 0 0 2.186-.419 4.613 4.613 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.186.043-.962.056-1.267.056-3.71s0-2.753-.056-3.71a6.581 6.581 0 0 0-.421-2.217zm-1.218 9.532a5.043 5.043 0 0 1-.311 1.688 2.987 2.987 0 0 1-1.712 1.711 4.985 4.985 0 0 1-1.67.311c-.95.044-1.218.055-3.654.055-2.438 0-2.687 0-3.655-.055a4.96 4.96 0 0 1-1.669-.311 2.985 2.985 0 0 1-1.719-1.711 5.08 5.08 0 0 1-.311-1.669c-.043-.95-.053-1.218-.053-3.654 0-2.437 0-2.686.053-3.655a5.038 5.038 0 0 1 .311-1.687c.305-.789.93-1.41 1.719-1.712a5.01 5.01 0 0 1 1.669-.311c.951-.043 1.218-.055 3.655-.055s2.687 0 3.654.055a4.96 4.96 0 0 1 1.67.311 2.991 2.991 0 0 1 1.712 1.712 5.08 5.08 0 0 1 .311 1.669c.043.951.054 1.218.054 3.655 0 2.436 0 2.698-.043 3.654h-.011z"/></svg></a></li>
-            </ul>
-        </nav>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-logos" aria-label="Kurumsal Logolar" style="margin-top: 0;">
+                <img src="img/GSB.png" alt="T.C. Gençlik ve Spor Bakanlığı" loading="lazy" width="40" height="40">
+                <img class="logo-unides" src="img/unides.png" alt="ÜNİDES" loading="lazy" width="62" height="32">
+                <img src="img/cop31.png" alt="COP31 Türkiye" loading="lazy" width="32" height="40">
+                <img src="img/Gümüşhane_University_logo.png" alt="Gümüşhane Üniversitesi" loading="lazy" width="40" height="40">
+                <img src="img/Trabzon_Üniversitesi.png" alt="Trabzon Üniversitesi" loading="lazy" width="40" height="40">
+                <img src="img/kluplogo.png" alt="Kodlama ve Dijital Çözümler Kulübü" loading="lazy" width="40" height="40">
+            </div>
+            <div class="footer-bottom">
+                <span>Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu</span>
+                <a href="index.html" style="color: var(--accent-lime);">← Zirve Ana Sayfasına Dön</a>
+            </div>
+        </div>
     </footer>
+
+    <script src="js/event-config.js" defer></script>
+    <script src="js/main.js" defer></script>
 </body>
 </html>

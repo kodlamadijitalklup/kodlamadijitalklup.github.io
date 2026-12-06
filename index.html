@@ -3,76 +3,972 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kodlama Dijital</title>
+    <title>Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu</title>
+    <meta name="description" content="Gümüşhane Üniversitesi ve Trabzon Üniversitesi iş birliğinde, ÜNİDES desteğiyle düzenlenen Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu (Eastern Black Sea Green Computing Summit & Sustainable Coding Hackathon) resmî etkinlik platformu.">
+    <meta name="keywords" content="Yeşil Bilişim, Green Computing, Sürdürülebilir Yazılım Mühendisliği, Green Software Engineering, Kodlama Maratonu, Hackathon, Gümüşhane Üniversitesi, Trabzon Üniversitesi, ÜNİDES">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:title" content="Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu">
+    <meta property="og:description" content="Teknolojiyi Geliştir. Geleceği Koru. Gümüşhane ve Trabzon'dan gençleri sürdürülebilir bilişim ve yeşil yazılım mühendisliği için bir araya getiriyoruz.">
+    <meta property="og:image" content="img/Karadeniz.jpeg">
+
+    <link rel="icon" type="image/png" href="img/kluplogo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/png" href="img/Logo.png">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu",
+        "alternateName": "Eastern Black Sea Green Computing Summit & Sustainable Coding Hackathon",
+        "startDate": "2026-12-08T10:00:00+03:00",
+        "endDate": "2026-12-08T17:30:00+03:00",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "location": {
+            "@type": "Place",
+            "name": "Trabzon Üniversitesi Çarşıbaşı Meslek Yüksekokulu",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Çarşıbaşı",
+                "addressRegion": "Trabzon",
+                "addressCountry": "TR"
+            }
+        },
+        "organizer": {
+            "@type": "Organization",
+            "name": "Gümüşhane Üniversitesi Kodlama ve Dijital Çözümler Kulübü"
+        }
+    }
+    </script>
 </head>
 <body>
-    <header>
-        
-        <nav id="head-menu">
-            <button id="menu-toggle" aria-label="Menüyü Aç/Kapat">☰</button>
-            <ul id="nav-links">
-                <li><a href="index.html"><img src="img/Logo.png" alt="Logo"></a></li>
-                
-                <li><a href="Etkinlikler.html"> Etkinlikler </a></li>
-                <li><a href="Projelerimiz.html">Projelerimiz</a></li>
-                <li><a href="Ekip.html">Ekip</a></li>
-                <li><a href="#">Bize Katıl</a></li>
-            </ul>
-        </nav>
+    <a class="skip-link" href="#ana-icerik">İçeriğe atla</a>
+
+    <!-- ==================== A. NAVIGATION / HEADER ==================== -->
+    <header class="site-header" role="banner">
+        <div class="container header-inner">
+            <a class="brand" href="#ana-sayfa" aria-label="Doğu Karadeniz Yeşil Bilişim Zirvesi Ana Sayfa">
+                <span class="brand-logo-wrap">
+                    <img src="img/kluplogo.png" alt="Kodlama ve Dijital Çözümler Kulübü Logosu" width="44" height="44">
+                </span>
+                <span class="brand-text">
+                    <span class="brand-title">Yeşil Bilişim Zirvesi</span>
+                    <span class="brand-sub">DOĞU KARADENİZ • ÜNİDES</span>
+                </span>
+            </a>
+
+            <nav aria-label="Ana gezinme">
+                <ul id="nav-menu" class="nav-menu">
+                    <li><a class="nav-link is-active" href="#ana-sayfa">Ana Sayfa</a></li>
+                    <li><a class="nav-link" href="#hakkinda">Zirve Hakkında</a></li>
+                    <li><a class="nav-link" href="#program">Program</a></li>
+                    <li><a class="nav-link" href="#hackathon">Hackathon</a></li>
+                    <li><a class="nav-link" href="#yesil-bilisim">Yeşil Bilişim</a></li>
+                    <li><a class="nav-link" href="#github">GitHub</a></li>
+                    <li><a class="nav-link" href="#iletisim">İletişim</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a class="header-github" data-event-href="githubRepoUrl" href="https://github.com/kodlamadijitalklup/Yesil-Bilisim" target="_blank" rel="noopener noreferrer" aria-label="GitHub Deposu">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+                    </svg>
+                    <span>Yesil-Bilisim</span>
+                </a>
+                <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menüyü aç">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7"/>
+                        <line x1="4" y1="12" x2="20" y2="12"/>
+                        <line x1="4" y1="17" x2="20" y2="17"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
     </header>
-    <main>
-        <section id="banner">
-            <p>Kodlama ve dijital çözümler klubu</p>
-            <p>Geleceği kodluyoruz, dijital Çözümler Üretiyoruz</p>
-            <a href="#">Daha Fazla Bilgi</a>
+
+    <main id="ana-icerik">
+        <!-- ==================== B. HERO SECTION ==================== -->
+        <section id="ana-sayfa" class="hero">
+            <div class="hero-bg-image" aria-hidden="true"></div>
+            <div class="hero-bg-gradient" aria-hidden="true"></div>
+            <div class="hero-grid-pattern" aria-hidden="true"></div>
+
+            <div class="container">
+                <div class="hero-layout">
+                    <div class="hero-content">
+                        <div class="hero-badges">
+                            <span class="status-pill">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <span data-event-field="statusBadge">8 Aralık 2026 • Salı</span>
+                            </span>
+                            <span class="tag-pill">ÜNİDES • COP31 Çevre ve İklim Çağrısı</span>
+                        </div>
+
+                        <h1 class="hero-title">
+                            Teknolojiyi Geliştir.<br>
+                            <span class="accent-text">Geleceği Koru.</span>
+                        </h1>
+
+                        <p class="hero-subtitle">Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu</p>
+                        <p class="hero-subtitle-en">Eastern Black Sea Green Computing Summit &amp; Sustainable Coding Hackathon</p>
+
+                        <p class="hero-desc">
+                            Yazılımın geleceğini yalnızca ne kadar hızlı çalıştığı değil, kaynakları ne kadar verimli kullandığı da belirliyor. Gümüşhane ve Trabzon'dan gençleri bir araya getirerek daha sürdürülebilir bir dijital gelecek için birlikte üretiyoruz.
+                        </p>
+
+                        <div class="hero-cta">
+                            <a class="btn btn--primary" href="#program">
+                                <span>Programı İncele</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                                </svg>
+                            </a>
+                            <a class="btn btn--secondary" data-event-href="githubRepoUrl" href="https://github.com/kodlamadijitalklup/Yesil-Bilisim" target="_blank" rel="noopener noreferrer">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+                                </svg>
+                                <span>GitHub Deposu</span>
+                            </a>
+                        </div>
+
+                        <div class="hero-meta-grid">
+                            <div class="hero-meta-item">
+                                <span class="hero-meta-label">Etkinlik Tarihi</span>
+                                <span class="hero-meta-value" data-event-field="dateDisplay">8 Aralık 2026 Salı</span>
+                            </div>
+                            <div class="hero-meta-item">
+                                <span class="hero-meta-label">Etkinlik Konumu</span>
+                                <span class="hero-meta-value" data-event-field="locationShort">Trabzon Üniversitesi Çarşıbaşı MYO</span>
+                            </div>
+                            <div class="hero-meta-item">
+                                <span class="hero-meta-label">Kurumsal İş Birliği</span>
+                                <span class="hero-meta-value">Gümüşhane Üni. &amp; Trabzon Üni.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bespoke SVG Green Computing Architecture Visual -->
+                    <div class="hero-visual" aria-label="Yeşil Bilişim ve Sürdürülebilir Yazılım Mimarisi Diyagramı">
+                        <div class="telemetry-card">
+                            <div class="telemetry-header">
+                                <div class="telemetry-dots" aria-hidden="true">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <span class="telemetry-label">green-computing.arch // v1.0</span>
+                            </div>
+
+                            <div class="architecture-svg-wrap">
+                                <svg viewBox="0 0 420 210" width="100%" role="img" aria-label="Algoritma, CPU, bellek ve enerji verimliliği veri akışı diyagramı">
+                                    <defs>
+                                        <linearGradient id="flowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#5eead4"/>
+                                            <stop offset="100%" stop-color="#a3e635"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <!-- Circuit / Data Flow Paths -->
+                                    <path d="M 38 55 H 125 L 155 85 H 265 L 295 55 H 382" fill="none" stroke="rgba(167,243,208,0.2)" stroke-width="1.5"/>
+                                    <path d="M 38 105 H 382" fill="none" stroke="url(#flowGrad)" stroke-width="2" stroke-dasharray="6 5"/>
+                                    <path d="M 38 155 H 125 L 155 125 H 265 L 295 155 H 382" fill="none" stroke="rgba(167,243,208,0.2)" stroke-width="1.5"/>
+
+                                    <!-- Left Node: Input Code -->
+                                    <rect x="16" y="34" width="96" height="42" rx="8" fill="#0d272c" stroke="#5eead4" stroke-opacity="0.5"/>
+                                    <text x="64" y="52" text-anchor="middle" fill="#a7f3d0" font-family="JetBrains Mono, monospace" font-size="9">ALGORİTMA</text>
+                                    <text x="64" y="66" text-anchor="middle" fill="#f2fbf6" font-family="Space Grotesk, sans-serif" font-size="10.5" font-weight="700">Veri &amp; Kod</text>
+
+                                    <!-- Left Lower Node -->
+                                    <rect x="16" y="134" width="96" height="42" rx="8" fill="#0d272c" stroke="rgba(167,243,208,0.3)"/>
+                                    <text x="64" y="152" text-anchor="middle" fill="#7a978e" font-family="JetBrains Mono, monospace" font-size="9">ALTYAPI</text>
+                                    <text x="64" y="166" text-anchor="middle" fill="#f2fbf6" font-family="Space Grotesk, sans-serif" font-size="10.5" font-weight="700">CPU / RAM</text>
+
+                                    <!-- Center Core Node: Green Software Engine -->
+                                    <rect x="150" y="64" width="120" height="82" rx="12" fill="#102620" stroke="#a3e635" stroke-width="1.6"/>
+                                    <circle cx="210" cy="88" r="10" fill="rgba(163,230,53,0.16)" stroke="#a3e635" stroke-width="1.4"/>
+                                    <circle cx="210" cy="88" r="3.5" fill="#a3e635"/>
+                                    <text x="210" y="114" text-anchor="middle" fill="#ffffff" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700">Yeşil Yazılım</text>
+                                    <text x="210" y="131" text-anchor="middle" fill="#a3e635" font-family="JetBrains Mono, monospace" font-size="8.5">OPTİMİZASYON</text>
+
+                                    <!-- Right Node: Energy Efficiency -->
+                                    <rect x="308" y="34" width="96" height="42" rx="8" fill="#0d272c" stroke="#a3e635" stroke-opacity="0.55"/>
+                                    <text x="356" y="52" text-anchor="middle" fill="#a3e635" font-family="JetBrains Mono, monospace" font-size="9">VERİMLİLİK</text>
+                                    <text x="356" y="66" text-anchor="middle" fill="#f2fbf6" font-family="Space Grotesk, sans-serif" font-size="10.5" font-weight="700">Düşük Enerji</text>
+
+                                    <!-- Right Lower Node: Open Output -->
+                                    <rect x="308" y="134" width="96" height="42" rx="8" fill="#0d272c" stroke="#5eead4" stroke-opacity="0.4"/>
+                                    <text x="356" y="152" text-anchor="middle" fill="#5eead4" font-family="JetBrains Mono, monospace" font-size="9">AÇIK KAYNAK</text>
+                                    <text x="356" y="166" text-anchor="middle" fill="#f2fbf6" font-family="Space Grotesk, sans-serif" font-size="10.5" font-weight="700">E-Rehber</text>
+                                </svg>
+                            </div>
+
+                            <div class="telemetry-pillars">
+                                <div class="telemetry-pillar">
+                                    <span class="telemetry-pillar-title">01. Green Computing Summit</span>
+                                    <span class="telemetry-pillar-tag">Seminerler</span>
+                                </div>
+                                <div class="telemetry-pillar">
+                                    <span class="telemetry-pillar-title">02. Sustainable Coding Hackathon</span>
+                                    <span class="telemetry-pillar-tag">Optimizasyon</span>
+                                </div>
+                                <div class="telemetry-pillar">
+                                    <span class="telemetry-pillar-title">03. Green Computing E-Guide</span>
+                                    <span class="telemetry-pillar-tag">Açık Erişim</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Institutional Logos Bar -->
+                <div class="hero-partners-strip" aria-label="Kurumsal Paydaş Logoları">
+                    <span class="hero-partners-label">Kurumsal Paydaşlar ve Destek</span>
+                    <div class="hero-logos">
+                        <img src="img/GSB.png" alt="T.C. Gençlik ve Spor Bakanlığı" width="44" height="44">
+                        <img class="logo-unides" src="img/unides.png" alt="ÜNİDES - Üniversite Öğrenci Toplulukları İş Birliği ve Destek Programı" width="70" height="36">
+                        <img src="img/cop31.png" alt="COP31 Türkiye" width="35" height="44">
+                        <img src="img/Gümüşhane_University_logo.png" alt="Gümüşhane Üniversitesi" width="44" height="44">
+                        <img src="img/Trabzon_Üniversitesi.png" alt="Trabzon Üniversitesi" width="44" height="44">
+                        <img src="img/kluplogo.png" alt="Kodlama ve Dijital Çözümler Kulübü" width="44" height="44">
+                    </div>
+                </div>
+            </div>
         </section>
-        <section id="activities">
-            <h2>Öne Çıkan Etkinlikler</h2><a href="Etkinlikler.html">
-            <div class="activity-card">
-               <div class="activity-badges">
-                <span class="badge-green">YENİ ETKİNLİK</span>
-                <span class="badge-date">03 Aralık 2026</span>
-               </div>
-               <h3>Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu</h3>
-               <p class="activity-desc">
-            Çevre ve İklim temalı bu zirve, hızlı kodlama maratonu ve fikir çalıştayları ile Gümüşhane Üniversitesi ve Trabzon Üniversitesi iş birliğinde gerçekleşiyor!
-            </p>
-            </div></a>
+
+        <!-- ==================== C. ETKİNLİK HAKKINDA & YEŞİL BİLİŞİM ==================== -->
+        <section id="hakkinda" class="section section--light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow eyebrow--light">Zirve Hakkında</span>
+                    <h2 class="section-title">Sürdürülebilir Bilişim İçin İki Üniversite, Tek Ortak Vizyon</h2>
+                    <p class="section-lead">
+                        Akademik seminerleri, fikir çalıştayını ve uygulamalı kodlama maratonunu birleştiren ulusal ölçekli bir teknik organizasyon.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-prose">
+                        <p>
+                            <strong>Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu</strong>, Gümüşhane Üniversitesi ve Trabzon Üniversitesi öğrencilerini sürdürülebilir bilişim, yeşil yazılım mühendisliği (Green Software Engineering) ve çevresel açıdan sorumlu teknoloji geliştirme ekseninde bir araya getirmektedir.
+                        </p>
+
+                        <div class="about-highlight">
+                            <p>
+                                Dijital teknolojilerin gelişmesiyle birlikte artan işlem gücü, veri depolama ve ağ kullanımı önemli bir enerji tüketimi ve çevresel etki oluşturmaktadır. Yazılım geliştiricilerin yalnızca işlevsel değil, aynı zamanda enerji ve kaynak verimliliğini gözeten çözümler üretmesi gerekmektedir.
+                            </p>
+                        </div>
+
+                        <p>
+                            T.C. Gençlik ve Spor Bakanlığı <strong>ÜNİDES</strong> (Üniversite Öğrenci Toplulukları İş Birliği ve Destek Programı) kapsamında, COP31 Türkiye süreciyle bağlantılı Çevre ve İklim özel çağrısında destek almaya hak kazanan bu proje; Gümüşhane Üniversitesi Gümüşhane Meslek Yüksekokulu ile Trabzon Üniversitesi Çarşıbaşı Meslek Yüksekokulu arasındaki akademik ve öğrenci topluluğu iş birliğini güçlendirmeyi hedeflemektedir.
+                        </p>
+                    </div>
+
+                    <aside class="collab-card">
+                        <h3>ÜNİDES Ulusal Proje Desteği</h3>
+                        <p>
+                            Gümüşhane Meslek Yüksekokulu Bilgisayar Teknolojileri Bölümü bünyesinde faaliyet gösteren Kodlama ve Dijital Çözümler Kulübü tarafından hazırlanan proje, Türkiye genelinde 855 başvuru arasından destek almaya hak kazanan 304 proje arasına seçilmiştir.
+                        </p>
+                        <button type="button" class="poster-preview-btn" data-open-poster aria-label="Resmî etkinlik afişini büyüt">
+                            <img class="poster-thumb" src="img/Karadeniz.jpeg" alt="Doğu Karadeniz Yeşil Bilişim Zirvesi resmî proje afişi" loading="lazy" width="64" height="84">
+                            <span class="poster-meta">
+                                <strong>Resmî Proje Duyuru Afişi</strong>
+                                <span>Tam ekran görüntüle →</span>
+                            </span>
+                        </button>
+                    </aside>
+                </div>
+
+                <!-- Yeşil Bilişim Odak Alanları -->
+                <div id="yesil-bilisim" style="padding-top: 72px;">
+                    <div class="section-header">
+                        <span class="eyebrow eyebrow--light">Bilimsel ve Teknik Çerçeve</span>
+                        <h2 class="section-title">Yeşil Bilişim Odak Alanları</h2>
+                        <p class="section-lead">
+                            Zirve ve maraton boyunca katılımcıların hem teorik farkındalık hem de uygulamalı mühendislik yetkinliği kazanacağı temel başlıklar.
+                        </p>
+                    </div>
+
+                    <div class="themes-grid">
+                        <article class="theme-card">
+                            <span class="theme-code">01 / KARBON</span>
+                            <h3>Dijital Karbon Ayak İzi</h3>
+                            <p>Yazılım yaşam döngüsü, ağ trafiği ve hesaplama süreçlerinin oluşturduğu dolaylı karbon emisyonlarının anlaşılması.</p>
+                        </article>
+                        <article class="theme-card">
+                            <span class="theme-code">02 / ALTYAPI</span>
+                            <h3>Veri Merkezleri ve Enerji</h3>
+                            <p>Sunucu çiftliklerinin elektrik tüketimi, soğutma gereksinimleri ve bulut kaynaklarının verimli kullanımı.</p>
+                        </article>
+                        <article class="theme-card">
+                            <span class="theme-code">03 / DONANIM</span>
+                            <h3>Elektronik Atık (E-Waste)</h3>
+                            <p>Donanım ömrünü uzatan hafif yazılımların önemi ve dijital cihazların çevresel yaşam döngüsü bilinci.</p>
+                        </article>
+                        <article class="theme-card">
+                            <span class="theme-code">04 / MÜHENDİSLİK</span>
+                            <h3>Green Software Engineering</h3>
+                            <p>Sürdürülebilir yazılım mühendisliği ilkelerinin mimari kararlara ve günlük geliştirme pratiklerine entegrasyonu.</p>
+                        </article>
+                        <article class="theme-card">
+                            <span class="theme-code">05 / ALGORİTMA</span>
+                            <h3>Kaynak Verimli Algoritmalar</h3>
+                            <p>Zaman ve bellek karmaşıklığını azaltan veri yapıları ile gereksiz hesaplama tekrarlarının önlenmesi.</p>
+                        </article>
+                        <article class="theme-card">
+                            <span class="theme-code">06 / SİSTEM</span>
+                            <h3>CPU ve Bellek Optimizasyonu</h3>
+                            <p>İşlemci döngülerini ve RAM tahsislerini düşürerek sistem yükünü hafifleten kod iyileştirme teknikleri.</p>
+                        </article>
+                        <article class="theme-card">
+                            <span class="theme-code">07 / YAZILIM</span>
+                            <h3>Enerji Verimli Geliştirme</h3>
+                            <p>Yalnızca hızlı değil, birim işlem başına daha az enerji tüketen sürdürülebilir yazılım geliştirme yaklaşımı.</p>
+                        </article>
+                        <article class="theme-card">
+                            <span class="theme-code">08 / ETİK &amp; AI</span>
+                            <h3>Sorumlu Yapay Zekâ ve Teknoloji</h3>
+                            <p>Yapay zekâ ve modern bilişim araçlarının çevresel maliyetini gözeterek bilinçli ve sorumlu teknoloji kullanımı.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== D. ETKİNLİK FORMATI ==================== -->
+        <section id="format" class="section section--forest">
+            <div class="container">
+                <div class="section-header section-header--center">
+                    <span class="eyebrow eyebrow--dark">Etkinlik Mimarisi</span>
+                    <h2 class="section-title">Üç Temel Bileşenden Oluşan Bütüncül Program</h2>
+                    <p class="section-lead">
+                        Teorik bilgi aktarımı, uygulamalı kod optimizasyonu ve kalıcı açık erişimli dijital çıktı üretimi tek bir organizasyonda birleşiyor.
+                    </p>
+                </div>
+
+                <div class="format-grid">
+                    <article class="format-card">
+                        <span class="format-index">MODÜL 01</span>
+                        <h3>Green Computing Summit</h3>
+                        <p class="format-subtitle">Yeşil Bilişim Zirvesi</p>
+                        <ul class="format-list">
+                            <li>Akademik seminerler ve uzman sunumları</li>
+                            <li>Dijital karbon ayak izi analizi</li>
+                            <li>Veri merkezleri ve enerji tüketimi</li>
+                            <li>Yeşil yazılım mühendisliği temelleri</li>
+                        </ul>
+                    </article>
+
+                    <article class="format-card format-card--featured">
+                        <span class="format-index">MODÜL 02</span>
+                        <h3>Sustainable Coding Hackathon</h3>
+                        <p class="format-subtitle">Sürdürülebilir Kodlama Maratonu</p>
+                        <ul class="format-list">
+                            <li>İki üniversiteden karma öğrenci takımları</li>
+                            <li>Gerçek verimsiz kod örneklerinin optimizasyonu</li>
+                            <li>İşlemci ve bellek kullanımının azaltılması</li>
+                            <li>Enerji verimli yazılım geliştirme pratiği</li>
+                        </ul>
+                    </article>
+
+                    <article class="format-card">
+                        <span class="format-index">MODÜL 03</span>
+                        <h3>Green Computing E-Guide</h3>
+                        <p class="format-subtitle">Yeşil Bilişim E-Rehberi</p>
+                        <ul class="format-list">
+                            <li>Katılımcı fikir çalıştayı oturumu</li>
+                            <li>Öğrencilerin sürdürülebilir çözüm önerileri</li>
+                            <li>Derlenmiş Sürdürülebilir Bilişim Rehberi</li>
+                            <li>GitHub üzerinden açık erişimli dijital çıktı</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== E. PROGRAM TIMELINE ==================== -->
+        <section id="program" class="section section--light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow eyebrow--light">Etkinlik Akışı</span>
+                    <h2 class="section-title">Günlük Zirve ve Maraton Programı</h2>
+                    <p class="section-lead">
+                        Gümüşhane'den Trabzon Çarşıbaşı'na ulaşımdan akademik oturumlara, kodlama maratonundan kapanış ve e-rehber sunumuna kadar tam gün akışı.
+                    </p>
+                </div>
+
+                <div class="schedule-notice" role="status">
+                    <div class="schedule-notice-text">
+                        <strong>Etkinlik Tarihi: <span data-event-field="dateDisplay">8 Aralık 2026 Salı</span></strong>
+                        <p data-event-field="statusNote">
+                            Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu, 8 Aralık 2026 Salı günü Trabzon Üniversitesi Çarşıbaşı Meslek Yüksekokulu'nda gerçekleştirilecektir.
+                        </p>
+                    </div>
+                    <span class="schedule-status-badge" data-event-field="statusBadge">8 Aralık 2026 • Salı</span>
+                </div>
+
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <span class="timeline-time">07:30 – 09:30</span>
+                        <div class="timeline-content">
+                            <h3>Gümüşhane'den Trabzon Çarşıbaşı'na Ulaşım</h3>
+                            <p>Gümüşhane Üniversitesi katılımcı heyetinin Trabzon Üniversitesi Çarşıbaşı MYO yerleşkesine hareketi ve varış.</p>
+                        </div>
+                        <span class="timeline-tag">Ulaşım</span>
+                    </li>
+                    <li class="timeline-item timeline-item--highlight">
+                        <span class="timeline-time">10:00 – 12:30</span>
+                        <div class="timeline-content">
+                            <h3>Açılış, Protokol Konuşmaları ve Akademik Seminerler</h3>
+                            <p>Yeşil Bilişim Zirvesi açılışı; dijital karbon ayak izi, veri merkezleri ve sürdürülebilir yazılım mühendisliği seminerleri.</p>
+                        </div>
+                        <span class="timeline-tag">Zirve Oturumu</span>
+                    </li>
+                    <li class="timeline-item">
+                        <span class="timeline-time">12:30 – 13:30</span>
+                        <div class="timeline-content">
+                            <h3>Öğle Yemeği ve İletişim Arası</h3>
+                            <p>İki üniversitenin öğrencileri, akademisyenler ve topluluk temsilcileri arasında tanışma ve etkileşim arası.</p>
+                        </div>
+                        <span class="timeline-tag">Ara &amp; İletişim</span>
+                    </li>
+                    <li class="timeline-item">
+                        <span class="timeline-time">13:30 – 14:30</span>
+                        <div class="timeline-content">
+                            <h3>Fikir Çalıştayı ve İletişim Oturumu</h3>
+                            <p>Sürdürülebilir ve yeşil bilişim pratikleri üzerine öğrenci çözüm önerilerinin geliştirilmesi ve e-rehber içerik katkısı.</p>
+                        </div>
+                        <span class="timeline-tag">Çalıştay</span>
+                    </li>
+                    <li class="timeline-item timeline-item--highlight">
+                        <span class="timeline-time">14:30 – 16:30</span>
+                        <div class="timeline-content">
+                            <h3>Sürdürülebilir Kodlama Maratonu (Hackathon)</h3>
+                            <p>Karma takımların verilen verimsiz kod örneklerini CPU ve bellek kullanımını azaltacak şekilde optimize etmesi.</p>
+                        </div>
+                        <span class="timeline-tag">Hackathon</span>
+                    </li>
+                    <li class="timeline-item timeline-item--highlight">
+                        <span class="timeline-time">16:30 – 17:30</span>
+                        <div class="timeline-content">
+                            <h3>Jüri Değerlendirmesi, E-Rehber Sunumu, Ödül Töreni ve Kapanış</h3>
+                            <p>Takım çözümlerinin değerlendirilmesi, Yeşil Bilişim E-Rehberi çıktısının sunulması ve kapanış oturumu.</p>
+                        </div>
+                        <span class="timeline-tag">Değerlendirme</span>
+                    </li>
+                    <li class="timeline-item">
+                        <span class="timeline-time">18:00</span>
+                        <div class="timeline-content">
+                            <h3>Gümüşhane'ye Dönüş</h3>
+                            <p>Etkinliğin tamamlanması ve Gümüşhane Üniversitesi katılımcılarının dönüş yolculuğu.</p>
+                        </div>
+                        <span class="timeline-tag">Dönüş</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ==================== F. HACKATHON TEKNİK BÖLÜMÜ ==================== -->
+        <section id="hackathon" class="section section--dark">
+            <div class="container">
+                <div class="hackathon-layout">
+                    <div>
+                        <span class="eyebrow eyebrow--dark">Sürdürülebilir Kodlama Maratonu</span>
+                        <h2 class="section-title">Yalnızca Daha Hızlı Değil, Daha Az Kaynak Tüketen Kod</h2>
+                        <p class="section-lead">
+                            Maraton boyunca katılımcılara verilen verimsiz kod örnekleri; işlemci yükünü ve bellek kullanımını azaltacak şekilde yeniden tasarlanır ve optimize edilir.
+                        </p>
+
+                        <div class="hackathon-points">
+                            <div class="hackathon-point">
+                                <h3>Algoritmik Karmaşıklığın Azaltılması</h3>
+                                <p>Gereksiz iç içe döngülerin ve tekrarlı hesaplamaların daha verimli veri yapılarıyla değiştirilmesi.</p>
+                            </div>
+                            <div class="hackathon-point">
+                                <h3>Bellek (RAM) Baskısının Düşürülmesi</h3>
+                                <p>Tüm veri kümesini bellekte kopyalamak yerine akış (streaming) ve yerinde işlem yaklaşımlarının tercih edilmesi.</p>
+                            </div>
+                            <div class="hackathon-point">
+                                <h3>Sürdürülebilir Mühendislik Bakış Açısı</h3>
+                                <p>Her satır kodun işlemci döngüsü ve enerji maliyeti taşıdığı bilinciyle ölçülebilir, temiz ve bakım yapılabilir çözümler üretilmesi.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Before / After Code Lab -->
+                    <div class="code-lab" aria-label="Kavramsal Kod Optimizasyonu Karşılaştırması">
+                        <div class="code-lab-bar">
+                            <div class="code-tabs" role="tablist" data-code-tabs aria-label="Kod optimizasyonu görünümü">
+                                <button type="button" class="code-tab is-active" role="tab" aria-selected="true" data-target="before">Önce: Verimsiz</button>
+                                <button type="button" class="code-tab" role="tab" aria-selected="false" tabindex="-1" data-target="after">Sonra: Optimize</button>
+                            </div>
+                            <span class="code-tab-badge">kavramsal_ornek.py</span>
+                        </div>
+
+                        <div class="code-panel is-active" role="tabpanel" data-code-panel="before">
+                            <pre class="code-block"><code><span class="c-comment"># Örnek: Tekrarlı arama ve tüm listenin bellekte kopyalanması</span>
+<span class="c-kw">def</span> <span class="c-fn">aktif_kayitlari_bul</span>(kayitlar, izinli_idler):
+    sonuc = []
+    <span class="c-kw">for</span> kayit <span class="c-kw">in</span> kayitlar:               <span class="c-warn"># O(n)</span>
+        <span class="c-kw">if</span> kayit[<span class="c-str">"id"</span>] <span class="c-kw">in</span> izinli_idler:  <span class="c-warn"># Liste taraması: O(m)</span>
+            <span class="c-kw">if</span> kayit <span class="c-kw">not in</span> sonuc:       <span class="c-warn"># Tekrarlı lineer arama</span>
+                sonuc.append(kayit)      <span class="c-warn"># Tüm kayıtlar RAM'de tutulur</span>
+    <span class="c-kw">return</span> sonuc</code></pre>
+                            <div class="code-metrics">
+                                <div class="metric-box">
+                                    <span class="metric-label">Zaman Karmaşıklığı</span>
+                                    <span class="metric-value metric-value--bad">O(n × m)</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-label">Bellek Profili</span>
+                                    <span class="metric-value metric-value--bad">Yüksek (Kopya Liste)</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-label">CPU Yükü</span>
+                                    <span class="metric-value metric-value--bad">Gereksiz Döngüler</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="code-panel" role="tabpanel" data-code-panel="after" hidden>
+                            <pre class="code-block"><code><span class="c-comment"># Optimize: Küme (hash set) araması ve bellek dostu üreteç (generator)</span>
+<span class="c-kw">def</span> <span class="c-fn">aktif_kayitlari_bul</span>(kayitlar, izinli_idler):
+    izinli_kume = <span class="c-fn">set</span>(izinli_idler)      <span class="c-comment"># O(1) ortalama arama maliyeti</span>
+    gorulenler = <span class="c-fn">set</span>()
+    <span class="c-kw">for</span> kayit <span class="c-kw">in</span> kayitlar:               <span class="c-comment"># Tek geçiş: O(n)</span>
+        kid = kayit[<span class="c-str">"id"</span>]
+        <span class="c-kw">if</span> kid <span class="c-kw">in</span> izinli_kume <span class="c-kw">and</span> kid <span class="c-kw">not in</span> gorulenler:
+            gorulenler.add(kid)
+            <span class="c-kw">yield</span> kayit                  <span class="c-comment"># İhtiyaç anında üretim</span></code></pre>
+                            <div class="code-metrics">
+                                <div class="metric-box">
+                                    <span class="metric-label">Zaman Karmaşıklığı</span>
+                                    <span class="metric-value metric-value--good">O(n + m)</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-label">Bellek Profili</span>
+                                    <span class="metric-value metric-value--good">Akış Tabanlı (Yield)</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-label">CPU Yükü</span>
+                                    <span class="metric-value metric-value--good">Azaltılmış Döngü</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="code-disclaimer">
+                            Not: Yukarıdaki kod bloğu hackathon yaklaşımını açıklamak için hazırlanmış kavramsal bir örnektir; yarışma soru seti ve ölçüm sonuçları etkinlik sırasında paylaşılacaktır.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== G. KATILIMCILAR VE TAKIMLAR ==================== -->
+        <section id="katilimcilar" class="section section--light">
+            <div class="container">
+                <div class="section-header section-header--center">
+                    <span class="eyebrow eyebrow--light">Planlanan Katılım Yapısı</span>
+                    <h2 class="section-title">Katılımcılar ve Karma Takımlar</h2>
+                    <p class="section-lead">
+                        İki üniversiteden öğrencilerin bilgi paylaşımını ve birlikte üretim kültürünü güçlendiren karma takım modeli.
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <div class="stat-number">40</div>
+                        <h3 class="stat-title">Gümüşhane Üniversitesi</h3>
+                        <p class="stat-desc">Planlanan aktif katılımcı öğrenci kontenjanı.</p>
+                    </article>
+                    <article class="stat-card">
+                        <div class="stat-number">40</div>
+                        <h3 class="stat-title">Trabzon Üni. Çarşıbaşı MYO</h3>
+                        <p class="stat-desc">Ev sahibi yerleşkeden planlanan aktif katılımcı öğrenci kontenjanı.</p>
+                    </article>
+                    <article class="stat-card">
+                        <div class="stat-number">4–5</div>
+                        <h3 class="stat-title">Kişilik Karma Takımlar</h3>
+                        <p class="stat-desc">İki üniversiteden öğrencilerin ortak çalıştığı hackathon takımları.</p>
+                    </article>
+                    <article class="stat-card">
+                        <div class="stat-number">100–150</div>
+                        <h3 class="stat-title">Hedeflenen Erişim</h3>
+                        <p class="stat-desc">Zirve, çalıştay ve etkinlik çıktılarıyla erişilmesi hedeflenen toplam öğrenci kitlesi.</p>
+                    </article>
+                </div>
+
+                <p class="quota-note">
+                    Yukarıdaki değerler proje başvuru belgesinde planlanan kontenjan ve hedeflenen erişim sayılarını ifade etmektedir.
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================== H. KURUMSAL PAYDAŞLAR ==================== -->
+        <section id="paydaslar" class="section section--white">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow eyebrow--light">Organizasyon Yapısı</span>
+                    <h2 class="section-title">Kurumsal Paydaşlar ve Destekçiler</h2>
+                    <p class="section-lead">
+                        Bakanlık desteği, üniversite birimleri ve öğrenci topluluğu iş birliğiyle hayata geçirilen ulusal proje ağı.
+                    </p>
+                </div>
+
+                <div class="partners-groups">
+                    <!-- Grup 1: Bakanlık & Program -->
+                    <div class="partner-group">
+                        <h3 class="partner-group-title">Destekleyen Bakanlık ve Program</h3>
+                        <div class="partner-cards">
+                            <article class="partner-card">
+                                <div class="partner-logo-box">
+                                    <img src="img/GSB.png" alt="T.C. Gençlik ve Spor Bakanlığı Logosu" loading="lazy" width="56" height="56">
+                                </div>
+                                <div class="partner-info">
+                                    <h3>T.C. Gençlik ve Spor Bakanlığı</h3>
+                                    <p>Ulusal gençlik ve üniversite toplulukları proje desteği.</p>
+                                </div>
+                            </article>
+                            <article class="partner-card">
+                                <div class="partner-logo-box partner-logo-box--wide">
+                                    <img src="img/unides.png" alt="ÜNİDES Logosu" loading="lazy" width="96" height="50">
+                                </div>
+                                <div class="partner-info">
+                                    <h3>ÜNİDES</h3>
+                                    <p>Üniversite Öğrenci Toplulukları İş Birliği ve Destek Programı.</p>
+                                </div>
+                            </article>
+                            <article class="partner-card">
+                                <div class="partner-logo-box">
+                                    <img src="img/cop31.png" alt="COP31 Türkiye Logosu" loading="lazy" width="44" height="56">
+                                </div>
+                                <div class="partner-info">
+                                    <h3>COP31 Türkiye</h3>
+                                    <p>Çevre ve iklim özel çağrısı tematik sürdürülebilirlik çerçevesi.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Grup 2: Üniversiteler ve MYO'lar -->
+                    <div class="partner-group">
+                        <h3 class="partner-group-title">Üniversiteler ve Akademik Birimler</h3>
+                        <div class="partner-cards">
+                            <article class="partner-card">
+                                <div class="partner-logo-box">
+                                    <img src="img/Gümüşhane_University_logo.png" alt="Gümüşhane Üniversitesi Logosu" loading="lazy" width="56" height="56">
+                                </div>
+                                <div class="partner-info">
+                                    <h3>Gümüşhane Üniversitesi</h3>
+                                    <p>Gümüşhane Meslek Yüksekokulu akademik ve kurumsal iş birliği.</p>
+                                </div>
+                            </article>
+                            <article class="partner-card">
+                                <div class="partner-logo-box">
+                                    <img src="img/Trabzon_Üniversitesi.png" alt="Trabzon Üniversitesi Logosu" loading="lazy" width="56" height="56">
+                                </div>
+                                <div class="partner-info">
+                                    <h3>Trabzon Üniversitesi</h3>
+                                    <p>Trabzon Üniversitesi Çarşıbaşı Meslek Yüksekokulu ev sahipliği ve iş birliği.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Grup 3: Topluluk ve Genç Ofis -->
+                    <div class="partner-group">
+                        <h3 class="partner-group-title">Düzenleyen Topluluk ve Koordinasyon</h3>
+                        <div class="partner-cards">
+                            <article class="partner-card">
+                                <div class="partner-logo-box">
+                                    <img src="img/kluplogo.png" alt="Kodlama ve Dijital Çözümler Kulübü Logosu" loading="lazy" width="56" height="56">
+                                </div>
+                                <div class="partner-info">
+                                    <h3>Kodlama ve Dijital Çözümler Kulübü</h3>
+                                    <p>Proje yürütücüsü öğrenci topluluğu (Gümüşhane Üniversitesi).</p>
+                                </div>
+                            </article>
+                            <article class="partner-card">
+                                <div class="partner-logo-box" aria-hidden="true">
+                                    <span class="partner-monogram">GÜ GO</span>
+                                </div>
+                                <div class="partner-info">
+                                    <h3>Gümüşhane Üniversitesi Genç Ofis</h3>
+                                    <p>Gençlik koordinasyonu ve proje uygulama paydaşı.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="leadership-bar">
+                    <div class="leadership-items">
+                        <span><strong>Akademik Danışman:</strong> Dr. Öğr. Üyesi Rabia Yaşa Koştaş (Gümüşhane Üniversitesi)</span>
+                        <span><strong>Akademik Danışman:</strong> Dr. Öğr. Üyesi Lokman Şılbır (Trabzon Üniversitesi)</span>
+                    </div>
+                    <a class="btn btn--outline-light" href="Ekip.html">Organizasyon Ekibini İncele →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== I. GITHUB / AÇIK KAYNAK ==================== -->
+        <section id="github" class="section section--dark">
+            <div class="container">
+                <div class="github-card">
+                    <div>
+                        <span class="eyebrow eyebrow--dark">Açık Kaynak &amp; Açık Erişim</span>
+                        <h2>Bilgi Paylaşıldıkça Sürdürülebilir.</h2>
+                        <p>
+                            Zirvede kullanılan kod örnekleri, geliştirilen çözümler, akademik sunumlar ve Yeşil Bilişim E-Rehberi açık kaynak yaklaşımıyla paylaşılacaktır.
+                        </p>
+                        <a class="btn btn--primary" data-event-href="githubRepoUrl" href="https://github.com/kodlamadijitalklup/Yesil-Bilisim" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+                            </svg>
+                            <span>GitHub Deposunu Ziyaret Et</span>
+                        </a>
+                    </div>
+
+                    <div class="repo-box">
+                        <div class="repo-path">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                            </svg>
+                            <span data-event-field="githubRepoLabel">kodlamadijitalklup/Yesil-Bilisim</span>
+                        </div>
+                        <ul class="repo-deliverables">
+                            <li>
+                                <span>Hackathon başlangıç ve optimizasyon örnekleri</span>
+                                <span class="repo-status">Planlanan Çıktı</span>
+                            </li>
+                            <li>
+                                <span>Takımların geliştirdiği açık kaynak çözümler</span>
+                                <span class="repo-status">Planlanan Çıktı</span>
+                            </li>
+                            <li>
+                                <span>Akademik seminer sunumları</span>
+                                <span class="repo-status">Planlanan Çıktı</span>
+                            </li>
+                            <li>
+                                <span>Yeşil Bilişim E-Rehberi (Green Computing E-Guide)</span>
+                                <span class="repo-status">Planlanan Çıktı</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== J. SIKÇA SORULAN SORULAR ==================== -->
+        <section id="sss" class="section section--light">
+            <div class="container">
+                <div class="section-header section-header--center">
+                    <span class="eyebrow eyebrow--light">Bilgi Merkezi</span>
+                    <h2 class="section-title">Sıkça Sorulan Sorular</h2>
+                    <p class="section-lead">
+                        Etkinlik kapsamı, yeşil bilişim kavramları, takım yapısı ve açık erişim çıktıları hakkında temel bilgiler.
+                    </p>
+                </div>
+
+                <div class="faq-list">
+                    <article class="faq-item is-open">
+                        <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-1">
+                            <span>Yeşil bilişim nedir?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div id="faq-1" class="faq-panel">
+                            <div class="faq-panel-inner">
+                                <p>
+                                    Yeşil bilişim (Green Computing); bilişim teknolojilerinin tasarımından kullanımına kadar olan süreçte enerji tüketimini, dijital karbon ayak izini ve elektronik atık (e-waste) etkisini azaltmayı amaçlayan çevresel açıdan sorumlu teknoloji yaklaşımıdır.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
+                            <span>Yeşil yazılım mühendisliği ne anlama gelir?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div id="faq-2" class="faq-panel">
+                            <div class="faq-panel-inner">
+                                <p>
+                                    Yeşil yazılım mühendisliği (Green Software Engineering), yazılımların yalnızca işlevsel ve hızlı olmasını değil; işlemci, bellek, depolama ve ağ kaynaklarını en verimli şekilde kullanarak daha az enerji tüketmesini hedefleyen mühendislik disiplinidir.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3">
+                            <span>Kodlama maratonunun amacı nedir?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div id="faq-3" class="faq-panel">
+                            <div class="faq-panel-inner">
+                                <p>
+                                    Sürdürülebilir Kodlama Maratonu'nda katılımcılara verilen verimsiz kod örneklerinin işlemci yükünü ve bellek kullanımını azaltacak şekilde optimize edilmesi amaçlanmaktadır. Temel hedef yalnızca kodu hızlandırmak değil, daha az kaynak tüketen ve sürdürülebilir yazılım çözümleri geliştirmektir.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4">
+                            <span>Takımlar nasıl oluşturulacak?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div id="faq-4" class="faq-panel">
+                            <div class="faq-panel-inner">
+                                <p>
+                                    Etkinlikte Gümüşhane Üniversitesi ve Trabzon Üniversitesi Çarşıbaşı Meslek Yüksekokulu öğrencilerinden oluşan 4–5 kişilik karma takımlar şeklinde çalışılması planlanmaktadır.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-5">
+                            <span>Hangi üniversitelerin öğrencileri katılabilir?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div id="faq-5" class="faq-panel">
+                            <div class="faq-panel-inner">
+                                <p>
+                                    Organizasyon, Gümüşhane Üniversitesi (planlanan 40 aktif öğrenci) ile Trabzon Üniversitesi Çarşıbaşı Meslek Yüksekokulu (planlanan 40 aktif öğrenci) öğrencilerini bir araya getirmek üzere tasarlanmıştır.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-6">
+                            <span>Etkinlikte hangi konular ele alınacak?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div id="faq-6" class="faq-panel">
+                            <div class="faq-panel-inner">
+                                <p>
+                                    Bilişimin dijital karbon ayak izi, veri merkezlerinin enerji tüketimi, elektronik atık (e-waste), sürdürülebilir yazılım mühendisliği, kaynak verimliliği yüksek algoritmalar, işlemci ve bellek optimizasyonu, enerji verimli yazılım geliştirme ile sorumlu yapay zekâ ve teknoloji kullanımı konuları ele alınacaktır.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-7">
+                            <span>Etkinlik çıktıları nerede paylaşılacak?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div id="faq-7" class="faq-panel">
+                            <div class="faq-panel-inner">
+                                <p>
+                                    Zirvede kullanılan kod örnekleri, geliştirilen çözümler, akademik sunumlar ve Yeşil Bilişim E-Rehberi açık kaynak yaklaşımıyla resmî <a href="https://github.com/kodlamadijitalklup/Yesil-Bilisim" target="_blank" rel="noopener noreferrer" style="color: var(--forest-primary); font-weight: 600; text-decoration: underline;">github.com/kodlamadijitalklup/Yesil-Bilisim</a> deposu üzerinden paylaşılacaktır.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </section>
     </main>
-    <footer>
-        <nav id="foot-menu">
-            <ul >
-                <li><a href="index.html">Ana Sayfa</a></li>
-                <li><a href="Etkinlikler.html"> Etkinlikler </a></li>
-                <li><a href="Projelerimiz.html">Projelerimiz</a></li>
-                <li><a href="Ekip.html">Ekip</a></li>
-                <li><a href="#">Bize Katıl</a></li>
-            </ul>
-            <ul id="links">
-                <li><a target="_blank" href="https://www.instagram.com/gmu.kodlamadijital?avpt=MXZ5eDl3emJudTkxcw%3D%3D&utm_source=qr" ><svg xmlns="http://www.w3.org/2000/svg" stroke="#ffffff" fill="#ffffff" stroke-width="0" viewBox="0 0 24 24" ><path d="M11.999 7.377a4.623 4.623 0 1 0 0 9.248 4.623 4.623 0 0 0 0-9.248zm0 7.627a3.004 3.004 0 1 1 0-6.008 3.004 3.004 0 0 1 0 6.008z"/><circle cx="16.806" cy="7.207" r="1.078"/><path d="M20.533 6.111A4.605 4.605 0 0 0 17.9 3.479a6.606 6.606 0 0 0-2.186-.42c-.963-.042-1.268-.054-3.71-.054s-2.755 0-3.71.054a6.554 6.554 0 0 0-2.184.42 4.6 4.6 0 0 0-2.633 2.632 6.585 6.585 0 0 0-.419 2.186c-.043.962-.056 1.267-.056 3.71 0 2.442 0 2.753.056 3.71.015.748.156 1.486.419 2.187a4.61 4.61 0 0 0 2.634 2.632 6.584 6.584 0 0 0 2.185.45c.963.042 1.268.055 3.71.055s2.755 0 3.71-.055a6.615 6.615 0 0 0 2.186-.419 4.613 4.613 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.186.043-.962.056-1.267.056-3.71s0-2.753-.056-3.71a6.581 6.581 0 0 0-.421-2.217zm-1.218 9.532a5.043 5.043 0 0 1-.311 1.688 2.987 2.987 0 0 1-1.712 1.711 4.985 4.985 0 0 1-1.67.311c-.95.044-1.218.055-3.654.055-2.438 0-2.687 0-3.655-.055a4.96 4.96 0 0 1-1.669-.311 2.985 2.985 0 0 1-1.719-1.711 5.08 5.08 0 0 1-.311-1.669c-.043-.95-.053-1.218-.053-3.654 0-2.437 0-2.686.053-3.655a5.038 5.038 0 0 1 .311-1.687c.305-.789.93-1.41 1.719-1.712a5.01 5.01 0 0 1 1.669-.311c.951-.043 1.218-.055 3.655-.055s2.687 0 3.654.055a4.96 4.96 0 0 1 1.67.311 2.991 2.991 0 0 1 1.712 1.712 5.08 5.08 0 0 1 .311 1.669c.043.951.054 1.218.054 3.655 0 2.436 0 2.698-.043 3.654h-.011z"/></svg></a></li>
-            </ul>
-        </nav>
+
+    <!-- ==================== K. FOOTER & İLETİŞİM ==================== -->
+    <footer id="iletisim" class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a class="brand" href="#ana-sayfa">
+                        <span class="brand-logo-wrap">
+                            <img src="img/kluplogo.png" alt="Kodlama ve Dijital Çözümler Kulübü Logosu" loading="lazy" width="44" height="44">
+                        </span>
+                        <span class="brand-text">
+                            <span class="brand-title">Doğu Karadeniz Yeşil Bilişim Zirvesi</span>
+                            <span class="brand-sub">Sürdürülebilir Kodlama Maratonu</span>
+                        </span>
+                    </a>
+                    <p class="footer-brand-desc">
+                        Gümüşhane Üniversitesi Kodlama ve Dijital Çözümler Kulübü yürütücülüğünde, Trabzon Üniversitesi Çarşıbaşı Meslek Yüksekokulu iş birliği ve T.C. Gençlik ve Spor Bakanlığı ÜNİDES desteğiyle düzenlenen ulusal proje.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Hızlı Bağlantılar</h3>
+                    <ul class="footer-links">
+                        <li><a href="#hakkinda">Zirve Hakkında</a></li>
+                        <li><a href="#program">Program Akışı</a></li>
+                        <li><a href="#hackathon">Kodlama Maratonu</a></li>
+                        <li><a href="#yesil-bilisim">Yeşil Bilişim Odakları</a></li>
+                        <li><a href="#paydaslar">Kurumsal Paydaşlar</a></li>
+                        <li><a href="Ekip.html">Organizasyon Ekibi</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>İletişim ve Kanallar</h3>
+                    <ul class="footer-links">
+                        <li>
+                            <a data-event-href="githubRepoUrl" href="https://github.com/kodlamadijitalklup/Yesil-Bilisim" target="_blank" rel="noopener noreferrer">
+                                GitHub: kodlamadijitalklup/Yesil-Bilisim
+                            </a>
+                        </li>
+                        <li>
+                            <a data-event-href="instagramUrl" href="https://www.instagram.com/gmu.kodlamadijital?avpt=MXZ5eDl3emJudTkxcw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
+                                Instagram: @gmu.kodlamadijital
+                            </a>
+                        </li>
+                        <li><a href="Etkinlikler.html">Etkinlik Arşivi ve Afiş</a></li>
+                        <li><span style="color: var(--text-on-dark-subtle); font-size: 0.88rem;">Gümüşhane Üniversitesi Gümüşhane MYO</span></li>
+                        <li><span style="color: var(--text-on-dark-subtle); font-size: 0.88rem;" data-event-field="locationFull">Trabzon Üniversitesi Çarşıbaşı Meslek Yüksekokulu, Trabzon</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-logos" aria-label="Kurumsal Logolar">
+                <img src="img/GSB.png" alt="T.C. Gençlik ve Spor Bakanlığı" loading="lazy" width="40" height="40">
+                <img class="logo-unides" src="img/unides.png" alt="ÜNİDES" loading="lazy" width="62" height="32">
+                <img src="img/cop31.png" alt="COP31 Türkiye" loading="lazy" width="32" height="40">
+                <img src="img/Gümüşhane_University_logo.png" alt="Gümüşhane Üniversitesi" loading="lazy" width="40" height="40">
+                <img src="img/Trabzon_Üniversitesi.png" alt="Trabzon Üniversitesi" loading="lazy" width="40" height="40">
+                <img src="img/kluplogo.png" alt="Kodlama ve Dijital Çözümler Kulübü" loading="lazy" width="40" height="40">
+            </div>
+
+            <div class="footer-bottom">
+                <span>Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu</span>
+                <span>Kodlama ve Dijital Çözümler Kulübü • ÜNİDES Destekli Proje</span>
+            </div>
+        </div>
     </footer>
 
-    <script>
-    const menuToggle = document.getElementById("menu-toggle");
-    const navLinks = document.getElementById("nav-links");
+    <!-- ==================== POSTER LIGHTBOX MODAL ==================== -->
+    <div id="poster-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="poster-modal-title" aria-hidden="true">
+        <div class="modal-dialog">
+            <button id="poster-modal-close" class="modal-close" type="button" aria-label="Pencereyi kapat">✕</button>
+            <div class="modal-grid">
+                <div class="modal-poster">
+                    <img src="img/Karadeniz.jpeg" alt="Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu Afişi" loading="lazy">
+                </div>
+                <div class="modal-body">
+                    <span class="eyebrow eyebrow--light">ÜNİDES Çevre ve İklim Özel Çağrısı</span>
+                    <h3 id="poster-modal-title">Doğu Karadeniz Yeşil Bilişim Zirvesi ve Sürdürülebilir Kodlama Maratonu</h3>
+                    <p>
+                        Gümüşhane Meslek Yüksekokulu Bilgisayar Teknolojileri Bölümü bünyesinde faaliyet gösteren Kodlama ve Dijital Çözümler Kulübü tarafından hazırlanan proje, Türkiye genelinde 855 proje arasından destek almaya hak kazanan 304 proje arasına girmiştir.
+                    </p>
+                    <p>
+                        COP31 Türkiye süreciyle bağlantılı olarak çevre ve iklim bilincini bilişim teknolojileriyle buluşturan organizasyon; Gümüşhane Üniversitesi ve Trabzon Üniversitesi Çarşıbaşı MYO iş birliğinde seminerler, fikir çalıştayı ve sürdürülebilir kodlama maratonunu kapsamaktadır.
+                    </p>
+                    <div class="modal-meta">
+                        <div><strong>Etkinlik Tarihi:</strong> <span data-event-field="dateDisplay">8 Aralık 2026 Salı</span></div>
+                        <div><strong>Akademik Danışman:</strong> Dr. Öğr. Üyesi Rabia Yaşa Koştaş (Gümüşhane Üniversitesi)</div>
+                        <div><strong>Akademik Danışman:</strong> Dr. Öğr. Üyesi Lokman Şılbır (Trabzon Üniversitesi)</div>
+                        <div><strong>Kurumsal Paydaşlar:</strong> T.C. GSB ÜNİDES • COP31 Türkiye • Gümüşhane Üni. MYO • Trabzon Üni. Çarşıbaşı MYO • Gümüşhane Üni. Genç Ofis</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-    menuToggle.addEventListener("click", () => {
-        navLinks.classList.toggle("open");
-        menuToggle.textContent = navLinks.classList.contains("open") ? "✕" : "☰";
-    });
-
-    // Mobilde bir linke tıklanınca menüyü otomatik kapat
-    navLinks.querySelectorAll("a").forEach(link => {
-        link.addEventListener("click", () => {
-            navLinks.classList.remove("open");
-            menuToggle.textContent = "☰";
-        });
-    });
-</script>
+    <script src="js/event-config.js" defer></script>
+    <script src="js/main.js" defer></script>
 </body>
 </html>
