@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renk Değiştirici</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            height: 100dvh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            background-color: #ffffff;
+            transition: background-color 0.3s ease;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        button {
+            flex: 1;
+            max-width: 180px;
+            height: 80px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #ffffff;
+            border: 3px solid #ffffff;
+            border-radius: 16px;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: transform 0.1s ease;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        .btn-yesil {
+            background-color: #2ecc71;
+        }
+
+        .btn-gri {
+            background-color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+
+    <button class="btn-yesil" onclick="renkDegistir('#2ecc71')">Yeşil</button>
+    <button class="btn-gri" onclick="renkDegistir('#7f8c8d')">Gri</button>
+
+    <script>
+        function renkDegistir(renk) {
+            document.body.style.backgroundColor = renk;
+        }
+    </script>
+
+</body>
+</html>
